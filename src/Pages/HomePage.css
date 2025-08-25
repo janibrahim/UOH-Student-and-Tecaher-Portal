@@ -1,0 +1,273 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 90px 20px;
+  animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes waveText {
+  0% {
+    transform: translateY(0);
+  }
+  20% {
+    transform: translateY(-10px);
+  }
+  40% {
+    transform: translateY(0);
+  }
+  60% {
+    transform: translateY(-6px);
+  }
+  80% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes SideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.content h2 {
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+.content p {
+  color: rgba(255, 255, 255, 0.482);
+  font-size: 15px;
+}
+.content h2 span {
+  background: linear-gradient(to right, #4caf50, #2196f3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 55px;
+  font-weight: bold;
+  animation: waveText 1.5s ease-in;
+}
+
+.content-text {
+  font-size: 18px;
+  max-width: 700px;
+  margin-bottom: 30px;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* BUTTONS */
+.Student-main,
+.Teacher-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.Student-main button,
+.Teacher-main button {
+  padding: 10px 12px;
+  font-size: 11px;
+  margin: 10px;
+  background: linear-gradient(to right, #388e3c, #66bb6a);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.Student-main button:hover,
+.Teacher-main button:hover {
+  box-shadow: 0 5px 15px rgba(76, 175, 80, 0.3);
+  background: linear-gradient(to right, #4caf50, #81c784);
+  transform: scale(1.05);
+}
+
+.Student-main,
+.Teacher-main h3 {
+  font-size: 20px;
+}
+
+.portal-links {
+  display: flex;
+  width: 600px;
+  margin-top: 50px;
+}
+
+
+
+/* 📱 Mobile (max 480px) */
+@media (max-width: 480px) {
+  .content {
+    margin-top: 50px;
+    padding: 40px 15px;
+  }
+
+  .content h2 {
+    font-size: 18px;
+  }
+
+  .content h2 span {
+    font-size: 28px;
+  }
+
+  .content p {
+    font-size: 13px;
+    width: 200px;
+  }
+
+  .content-text {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .portal-links {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 30px;
+    gap: 15px;
+  }
+
+  .Student-main,
+  .Teacher-main {
+    width: 100%;
+  }
+
+  .Student-main button,
+  .Teacher-main button {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+}
+
+/* 📲 Tablets (481px - 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .content {
+    padding: 60px 20px;
+  }
+
+  .content h2 {
+    font-size: 22px;
+  }
+
+  .content h2 span {
+    font-size: 38px;
+  }
+
+  .content-text {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .portal-links {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    margin-top: 40px;
+  }
+
+  .Student-main,
+  .Teacher-main {
+    margin-bottom: 20px;
+  }
+
+  .Student-main button,
+  .Teacher-main button {
+    font-size: 13px;
+    padding: 10px 14px;
+  }
+}
+
+/* 💻 Small to Medium Desktops (769px - 1200px) */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .content {
+    padding: 80px 40px;
+  }
+
+  .content h2 {
+    font-size: 26px;
+  }
+
+  .content h2 span {
+    font-size: 44px;
+  }
+
+  .content-text {
+    font-size: 17px;
+  }
+
+  .portal-links {
+    width: 80%;
+    justify-content: space-around;
+  }
+
+  .Student-main button,
+  .Teacher-main button {
+    font-size: 14px;
+    padding: 12px 16px;
+  }
+}
+
+/* 🖥️ Large Screens (1201px and above) */
+@media (min-width: 1201px) {
+  .content {
+    padding: 100px 60px;
+  }
+
+  .content h2 {
+    font-size: 30px;
+  }
+
+  .content h2 span {
+    font-size: 55px;
+  }
+
+  .content-text {
+    font-size: 18px;
+    line-height: 1.8;
+  }
+
+  .portal-links {
+    width: 600px;
+  }
+
+  .Student-main button,
+  .Teacher-main button {
+    font-size: 15px;
+    padding: 12px 18px;
+  }
+}

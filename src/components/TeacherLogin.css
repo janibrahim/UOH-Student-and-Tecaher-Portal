@@ -1,0 +1,449 @@
+.teacher-login-page {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 80px 100px;
+}
+
+.Tlogin-head {
+  padding: 90px 20px;
+  animation: fadeIn 1.5s ease-in;
+  text-align: left;
+  
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeRotate {
+  from {
+    opacity: 0;
+    transform: rotate(-5deg) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0) scale(1);
+  }
+}
+
+.Tlogin-form h2 {
+  animation: fadeRotate 1s ease-out 0.6s backwards;
+}
+
+.Tlogin-head h2 {
+  font-size: 25px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+.Tlogin-head p {
+  color: rgba(255, 255, 255, 0.482);
+  font-size: 15px;
+}
+
+@keyframes textShine {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.Tlogin-head h2 span {
+  background: linear-gradient(to right, #4caf50, #2196f3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 50px;
+  font-weight: bold;
+    animation: textShine 3s linear infinite;
+
+}
+
+.Tlogin-text {
+  font-size: 18px;
+  max-width: 700px;
+  margin-bottom: 30px;
+  line-height: 1.8;
+  color: #555;
+  text-align: left;
+}
+
+
+
+.Tlogin-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+  animation: waveText 8s infinite alternate ease-in-out;
+  border-radius: 20px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.Tlogin-form {
+  padding: 2.5rem 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.639);
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  width: 340px;
+  animation: fadeIn 1s ease-in-out;
+  transition: transform 0.3s ease;
+}
+
+.Tlogin-form h2 {
+  font-size: 26px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #007bff, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.Tlogin-form p {
+  margin-bottom: 15px;
+  color: #958e8e;
+  font-size: 14px;
+  animation: slideUp 1.2s ease-in-out;
+}
+
+.Tuser {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.Tuser i {
+  border: 1.5px solid #007bff;
+  border-radius: 10px;
+  padding: 12px 22px 12px 22px;
+  background: linear-gradient(90deg, #007bff, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #007bff;
+  margin-right: 10px;
+  animation: popup 1s ease-in-out;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.Tpassword i {
+  border: 1.5px solid #007bff;
+  border-radius: 10px;
+  padding: 11px;
+  margin-right: 10px;
+  animation: SlideIn 1s ease-in-out;
+  padding: 12px 22px 12px 22px;
+  background: linear-gradient(90deg, #007bff, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #007bff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+
+.Tpassword {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.Tinput-container input {
+  width: 85%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.Tinput-container input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
+  transform: scale(1.03);
+}
+
+.Tlogin-form button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #007bff, #00c6ff, #0072ff);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: fadeIn 2s ease-in-out;
+  background-size: 200% auto;
+}
+
+.Tlogin-form button:hover {
+  background-position: right center;
+  transform: scale(1.07);
+  box-shadow: 0 5px 15px rgba(0, 123, 255, 0.4);
+}
+
+/* ✨ Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* 📱 Mobile (default) */
+@media (max-width: 480px) {
+  .teacher-login-page {
+    display: block;
+    margin: 0px 20px;
+  }
+
+  .Tlogin-head {
+    padding: 40px 10px 15px;
+    animation: fadeIn 1.5s ease-in;
+    text-align: left;
+  }
+
+  .Tlogin-head h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  .Tlogin-head h2 span {
+    font-size: 28px;
+  }
+
+  .Tlogin-head p {
+    font-size: 13px;
+  }
+
+  .Tlogin-form {
+    width: 100%;
+    max-width: 320px;
+    padding: 1.5rem;
+  }
+
+  .Tlogin-form h2 {
+    font-size: 20px;
+  }
+
+  .Tlogin-form p {
+    font-size: 13px;
+  }
+
+  .Tinput-container input {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .Tlogin-form button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .Tpassword i,
+  .Tuser i {
+    font-size: 14px;
+    border-radius: 10px;
+    padding: 10px 14px;
+  }
+}
+
+/* 📲 Tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+  .teacher-login-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px auto;
+  }
+
+  .Tlogin-head {
+    padding: 60px 20px 20px;
+    text-align: center;
+  }
+
+  .Tlogin-head h2 {
+    font-size: 22px;
+  }
+
+  .Tlogin-head h2 span {
+    font-size: 38px;
+  }
+
+  .Tlogin-head p {
+    font-size: 16px;
+  }
+
+  .Tlogin-form {
+    width: 100%;
+    max-width: 700px;
+    padding: 3rem;
+  }
+
+  .Tlogin-form h2 {
+    font-size: 22px;
+  }
+
+  .Tlogin-form p {
+    font-size: 14px;
+  }
+
+  .Tinput-container input {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .Tlogin-form button {
+    font-size: 15px;
+    padding: 12px;
+  }
+}
+
+/* 💻 Small–Medium Desktops */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .teacher-login-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 40px auto;
+  }
+
+  .Tlogin-head {
+    padding: 100px 30px 20px;
+    text-align: center;
+  }
+
+  .Tlogin-head h2 {
+    font-size: 26px;
+  }
+
+  .Tlogin-head h2 span {
+    font-size: 40px;
+  }
+
+  .Tlogin-head p {
+    font-size: 15px;
+  }
+
+  .Tlogin-form {
+    width: 480px;
+    padding: 3rem;
+  }
+
+  .Tlogin-form h2 {
+    font-size: 24px;
+  }
+
+  .Tlogin-form p {
+    font-size: 15px;
+  }
+
+  .Tinput-container input {
+    font-size: 15px;
+    padding: 14px;
+  }
+
+  .Tlogin-form button {
+    font-size: 16px;
+    padding: 14px;
+  }
+}
+
+/* 🖥️ Extra Large Screens */
+@media (min-width: 1201px) {
+  .teacher-login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 60px auto;
+  }
+
+  .Tlogin-head {
+    padding: 100px 40px 30px;
+    text-align: center;
+  }
+
+  .Tlogin-head h2 {
+    font-size: 30px;
+  }
+
+  .Tlogin-head h2 span {
+    font-size: 44px;
+  }
+
+  .Tlogin-head p {
+    font-size: 16px;
+  }
+
+  .Tlogin-form {
+    width: 500px;
+    padding: 3.5rem;
+  }
+
+  .Tlogin-form h2 {
+    font-size: 26px;
+  }
+
+  .Tlogin-form p {
+    font-size: 16px;
+  }
+
+  .Tinput-container input {
+    font-size: 16px;
+    padding: 15px;
+  }
+
+  .Tlogin-form button {
+    font-size: 17px;
+    padding: 15px;
+  }
+}
+

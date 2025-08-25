@@ -1,0 +1,35 @@
+.footer {
+  background-color: rgba(0, 0, 0, 0.116);
+  margin: 10px auto;
+  position: absolute;
+  bottom: 1px;
+  transition: 1s all;
+  border-radius: 10px;
+  box-shadow: 1 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 10px 30px;
+  margin-top: 10px;
+  width: 95%;
+  margin: 1.5% auto 0 auto;
+  display: flex;
+  justify-content: space-around;
+}
+
+.foot {
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.116);
+}
+
+@media (max-width: 768px) {
+   .footer{
+      display: flex;
+      justify-content: space-between;
+   }
+   .footer p{
+      font-size: 12px;
+   }
+  .grid-flow-col svg {
+    width: 20px;
+  }
+}
